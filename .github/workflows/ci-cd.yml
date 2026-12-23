@@ -3,6 +3,8 @@ name: CI/CD Pipeline (Build, Push & GitOps Update)
 on:
   push:
     branches: [ "main" ]
+    paths:
+      - "app/**"
 
 env:
   REGISTRY: ghcr.io
