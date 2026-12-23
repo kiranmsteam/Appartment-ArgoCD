@@ -9,6 +9,6 @@ resources:
   - service.yaml
 
 images:
-  - name: apartment-app
+  - name: ghcr.io/kiranmsteam/apartment-app
     newName: ghcr.io/kiranmsteam/apartment-app
-    newTag: sha-9377c12
+    newTag: sha-2469718904d0acf94799b339cceb2871ec0d9ffb
