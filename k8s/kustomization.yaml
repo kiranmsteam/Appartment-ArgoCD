@@ -11,4 +11,4 @@ resources:
 images:
   - name: apartment-app
     newName: ghcr.io/kiranmsteam/apartment-app
-    newTag: sha-2469718904d0acf94799b339cceb2871ec0d9ffb
+    newTag: sha-9377c12
